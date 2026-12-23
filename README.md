@@ -49,3 +49,8 @@ OpenStreetMap tags alone miss **70%+ of real business emails and social links**.
 ## 📺 Watch Full Demo Tutorial
 - 🇪🇸 Tutorial YouTube (Español): https://youtu.be/8fRoxsE5eDc
 - 🇷🇺 Видео-разбор YouTube (Русский): https://youtu.be/T0Z7hdmegxg
+
+---
+
+## 📣 Free Templates & Updates (Telegram)
+- 🇷🇺 **Новые бесплатные шаблоны n8n, Ollama и разборы (Telegram)**: https://t.me/n8n_autoflow_ru
